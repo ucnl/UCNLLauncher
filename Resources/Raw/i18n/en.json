@@ -7,6 +7,7 @@
   "launcher.app.lblx.desc": "Virtual Long Baseline (VLBL)",
   "launcher.app.uwave.desc": "Apps for uWave modems",
   "launcher.app.uwavesuite.desc": "Tracking, USBL and VLBL for uWave modems",
+  "launcher.app.upulse.desc": "Diver monitoring",
   "launcher.app.uwaver.desc": "uWave protocol demo",
   "launcher.app.redphone.desc": "Configurator for RedPhone-DX diver communication units",
   "launcher.utils.name": "Utilities",

@@ -44,7 +44,8 @@ public partial class MainPage : ContentPage
         { "uConsole", "https://docs.unavlab.com/uConsole/" },
         { "AzimuthWebSuite", "https://docs.unavlab.com/AzimuthWebSuite/" },
         { "AzimuthLBLX", "https://docs.unavlab.com/AzimuthLBLX/" },
-        { "uGNSSMonitor", "https://docs.unavlab.com/uGNSS-Monitor/" }
+        { "uGNSSMonitor", "https://docs.unavlab.com/uGNSS-Monitor/" },
+        { "uPulse", "https://docs.unavlab.com/uPulse/" }
     };
 
     public MainPage()
